@@ -1,0 +1,9 @@
+ffmpeg version 6.1.1 Copyright (c) 2000-2023 the FFmpeg developers
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'fleetzone_sample.mp4':
+  Duration: 00:00:54.00, start: 0.000000, bitrate: 2500 kb/s
+  Stream #0:0: Video: h264, yuv420p, 1080x1920, 30 fps
+[Parsed_showinfo_1 @ 0x55] n:   0 pts:      0 pts_time:0       duration: 0.03333 fmt:yuv420p sar:1/1 s:1080x1920 i:P iskey:1 type:I checksum:AAAA mean:[128 128 128] stdev:[10 10 10]
+[Parsed_showinfo_1 @ 0x55] n: 375 pts:  12500 pts_time:12.5     duration: 0.03333 fmt:yuv420p sar:1/1 s:1080x1920 i:P iskey:0 type:P checksum:BBBB mean:[200 40 40] stdev:[12 9 9]
+[Parsed_showinfo_1 @ 0x55] n: 900 pts:  30000 pts_time:30       duration: 0.03333 fmt:yuv420p sar:1/1 s:1080x1920 i:P iskey:0 type:P checksum:CCCC mean:[40 40 200] stdev:[9 9 12]
+[Parsed_showinfo_1 @ 0x55] n: 1350 pts: 45000 pts_time:45       duration: 0.03333 fmt:yuv420p sar:1/1 s:1080x1920 i:P iskey:0 type:P checksum:DDDD mean:[40 200 40] stdev:[9 12 9]
+frame= 1620 fps=0.0 q=-0.0 Lsize=N/A time=00:00:54.00 bitrate=N/A speed= 120x
